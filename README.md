@@ -1,6 +1,6 @@
 # Pharma Careers India
 
-[YouTube · @gpatofficial](https://youtube.com/@gpatofficial) · [Telegram · Rx Daily Pharma Quiz](https://t.me/Rxdailypharmaquiz)
+[YouTube · @gpatofficial](https://youtube.com/@gpatofficial) · [Telegram · RxMeritForge AI Live Quiz Arena](https://t.me/Rxdailypharmaquiz) · [Telegram members only](https://t.me/c/5790309228/3)
 
 मोबाइल या कंप्यूटर पर index.html खोलें। Fresher या Experienced चुनें। हर दिन एक सवाल का 45 सेकंड में जवाब रिकॉर्ड करें। अनुभवी उम्मीदवार अपने काम का गोपनीय विवरण साझा किए बिना स्थिति, जिम्मेदारी, कार्रवाई और परिणाम बताएं।
 
@@ -8,7 +8,7 @@
 
 ## YouTube से जोड़ना
 
-GitHub Pages में main branch का root चुनें। प्रकाशित URL को चैनल की profile links और long video के description में जोड़ें। वीडियो के लिए YOUTUBE.md देखें।
+GitHub Actions से main branch का index.html अपने आप प्रकाशित होता है। प्रकाशित URL को चैनल की profile links और long video के description में जोड़ें। वीडियो के लिए YOUTUBE.md देखें।
 
 ## आगे पढ़ें
 
