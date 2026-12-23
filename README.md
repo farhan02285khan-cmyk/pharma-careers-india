@@ -1,12 +1,14 @@
 # Pharma Careers India
 
+[YouTube · @gpatofficial](https://youtube.com/@gpatofficial) · [Telegram · Rx Daily Pharma Quiz](https://t.me/Rxdailypharmaquiz)
+
 मोबाइल या कंप्यूटर पर index.html खोलें। Fresher या Experienced चुनें। हर दिन एक सवाल का 45 सेकंड में जवाब रिकॉर्ड करें। अनुभवी उम्मीदवार अपने काम का गोपनीय विवरण साझा किए बिना स्थिति, जिम्मेदारी, कार्रवाई और परिणाम बताएं।
 
 यह शुरुआती सूची है। हर कंपनी में पदों के नाम और पात्रता अलग हो सकते हैं। ये अभ्यास के लिए बनाए गए सवाल हैं। किसी कंपनी के वास्तविक इंटरव्यू से लिए जाने का दावा नहीं है।
 
 ## YouTube से जोड़ना
 
-index.html में const channel="" के बीच अपने चैनल का पूरा HTTPS पता डालें। GitHub Pages में main branch का root चुनें। प्रकाशित URL को चैनल की profile links और long video के description में जोड़ें। वीडियो के लिए YOUTUBE.md देखें।
+GitHub Pages में main branch का root चुनें। प्रकाशित URL को चैनल की profile links और long video के description में जोड़ें। वीडियो के लिए YOUTUBE.md देखें।
 
 ## आगे पढ़ें
 

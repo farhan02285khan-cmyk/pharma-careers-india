@@ -23,8 +23,12 @@
 
 ## पहले लंबे वीडियो का विवरण
 
-Pharma में पहली नौकरी ढूँढ रहे हैं या role बदल रहे हैं? इस वीडियो में हम छह departments के search terms और interview questions देखेंगे। अभ्यास पेज चैनल की profile links में मिलेगा।
+Pharma में पहली नौकरी ढूँढ रहे हैं या role बदल रहे हैं? इस वीडियो में हम छह departments के search terms और interview questions देखेंगे। 
 
-लिंक प्रकाशित होने पर ही अंतिम वाक्य इस्तेमाल करें। Pinned comment में पूछें “अगला mock interview किस role के लिए रखें और आप fresher हैं या experienced?” निजी दस्तावेज़ या patient details न माँगें।
+Telegram पर क्विज़ खेलें — https://t.me/Rxdailypharmaquiz
+
+YouTube पर और वीडियो देखें — https://youtube.com/@gpatofficial
+
+Pinned comment में पूछें “अगला mock interview किस role के लिए रखें और आप fresher हैं या experienced?” निजी दस्तावेज़ या patient details न माँगें।
 
 अगले हफ्ते YouTube Studio में हर वीडियो के views, subscribers gained और average percentage viewed की तुलना उसी format के वीडियो से करें। सबसे ज्यादा पूछे गए सवाल को अगले वीडियो में लें।
